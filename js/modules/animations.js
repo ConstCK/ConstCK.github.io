@@ -99,10 +99,17 @@ export class Animations {
 
         const updateIndicator = () => {
             const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (window.scrollY / windowHeight) * 100;
+
+            if (windowHeight <= 0) {
+                indicator.style.width = '0%';
+                return;
+            }
+
+            const scrolled = Math.min(100, Math.max(0, (window.scrollY / windowHeight) * 100));
             indicator.style.width = scrolled + '%';
         };
 
+        updateIndicator();
         window.addEventListener('scroll', throttle(updateIndicator, CONFIG.SCROLL_THROTTLE_DELAY));
     }
 

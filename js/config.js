@@ -27,10 +27,10 @@ export const CONFIG = {
     DEFAULT_OPEN_SECTIONS: 2,
 
     KEYBOARD_SHORTCUTS: {
-        PRINT: 'p',
-        THEME_SWITCH: 'k',
-        OPEN_ALL: 'o',
-        CLOSE_ALL: 'C'
+        PRINT: 'KeyP',
+        THEME_SWITCH: 'KeyK',
+        OPEN_ALL: 'KeyO',
+        CLOSE_ALL: 'KeyC'
     },
 
     BACK_TO_TOP_BUTTON: {

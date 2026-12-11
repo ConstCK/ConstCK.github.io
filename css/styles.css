@@ -732,16 +732,30 @@ html[lang="en"] .pdf-btn[data-title-en]:hover::before {
     opacity: 1;
 }
 
+.section-heading {
+    margin: 0;
+    font-size: 1em;
+    font-weight: inherit;
+}
+
 .section-header {
+    width: 100%;
     padding: 20px 30px;
     background: var(--bg-color);
     cursor: pointer;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 12px;
     user-select: none;
     transition: all 0.3s ease;
+    border: none;
     border-left: 5px solid transparent;
+    border-radius: 0;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    appearance: none;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     position: relative;
 }
@@ -751,7 +765,7 @@ html[lang="en"] .pdf-btn[data-title-en]:hover::before {
     border-left-color: var(--primary-color);
 }
 
-.section-header h3 {
+.section-header .section-title {
     font-size: 1.5em;
     font-weight: 700;
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color), var(--accent-color));
@@ -763,7 +777,7 @@ html[lang="en"] .pdf-btn[data-title-en]:hover::before {
     transition: background-position 0.5s ease;
 }
 
-.section-header:hover h3 {
+.section-header:hover .section-title {
     background-position: right center;
     animation: gradientShift 2s ease infinite;
 }
@@ -1559,119 +1573,6 @@ html[lang="en"] .tech-tags span[data-tooltip-en]:hover::before {
     font-family: var(--font-secondary);
 }
 
-body.theme-elegant {
-    --primary-color: #415A77;
-    --secondary-color: #1B263B;
-    --accent-color: #778DA9;
-    --bg-color: #E0E1DD;
-    --bg-secondary: #ffffff;
-    --text-color: #0D1B2A;
-    --text-secondary: #1B263B;
-    --border-color: #778DA9;
-    --shadow: 0 10px 30px rgba(13, 27, 42, 0.1);
-    --shadow-hover: 0 15px 40px rgba(13, 27, 42, 0.15);
-    --font-primary: 'Montserrat', sans-serif;
-    --font-secondary: 'Lato', sans-serif;
-}
-
-body.theme-organic {
-    --primary-color: #2C786C;
-    --secondary-color: #2E4F4F;
-    --accent-color: #90D26D;
-    --bg-color: #F5F8E7;
-    --bg-secondary: #D9EDBF;
-    --text-color: #2E4F4F;
-    --text-secondary: #2C786C;
-    --border-color: #90D26D;
-    --shadow: 0 10px 30px rgba(46, 79, 79, 0.15);
-    --shadow-hover: 0 15px 40px rgba(46, 79, 79, 0.2);
-    --font-primary: 'Nunito', sans-serif;
-    --font-secondary: 'Lato', sans-serif;
-}
-
-body.theme-professional {
-    --primary-color: #1F4E79;
-    --secondary-color: #2E75B6;
-    --accent-color: #2E75B6;
-    --bg-color: #FFFFFF;
-    --bg-secondary: #F2F2F2;
-    --text-color: #0A0A0A;
-    --text-secondary: #444444;
-    --border-color: #CCCCCC;
-    --shadow: 0 10px 30px rgba(31, 78, 121, 0.1);
-    --shadow-hover: 0 15px 40px rgba(31, 78, 121, 0.15);
-    --font-primary: 'Inter', sans-serif;
-    --font-secondary: 'Source Sans Pro', sans-serif;
-}
-
-body.theme-cozy {
-    --primary-color: #7eb8f7;
-    --secondary-color: #2d5a7b;
-    --accent-color: #7ab8d4;
-    --bg-color: #1a1d24;
-    --bg-secondary: #252a33;
-    --text-color: #e4e8ec;
-    --text-secondary: #9ca3af;
-    --border-color: #3d4551;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.45);
-    --font-primary: 'Lato', sans-serif;
-    --font-secondary: 'Nunito', sans-serif;
-}
-
-body.theme-malachite {
-    --primary-color: #0F544A;
-    --secondary-color: #1BAA8A;
-    --accent-color: #7FD8BE;
-    --bg-color: #FDFBF7;
-    --bg-secondary: #E8F4F1;
-    --text-color: #0F544A;
-    --text-secondary: #1BAA8A;
-    --border-color: #7FD8BE;
-    --shadow: 0 10px 30px rgba(15, 84, 74, 0.12);
-    --shadow-hover: 0 15px 40px rgba(15, 84, 74, 0.18);
-    --font-primary: 'Poppins', sans-serif;
-    --font-secondary: 'Work Sans', sans-serif;
-}
-
-body.theme-luxury {
-    --primary-color: #B8860B;
-    --secondary-color: #D4AF37;
-    --accent-color: #FFD700;
-    --bg-color: #f7f2e8;
-    --bg-secondary: #fdf9f0;
-    --text-color: #2C2C2C;
-    --text-secondary: #5A5A5A;
-    --border-color: #D4AF37;
-    --shadow: 0 10px 30px rgba(184, 134, 11, 0.2);
-    --shadow-hover: 0 15px 40px rgba(184, 134, 11, 0.3);
-    --font-primary: 'Poppins', sans-serif;
-    --font-secondary: 'Work Sans', sans-serif;
-}
-
-body.theme-luxury .name {
-    font-size: 2.1em;
-}
-
-body.theme-burgundy {
-    --primary-color: #8B1535;
-    --secondary-color: #5C0E24;
-    --accent-color: #B71C3A;
-    --bg-color: #fdf0f2;
-    --bg-secondary: #fff5f5;
-    --text-color: #2D132C;
-    --text-secondary: #8B1535;
-    --border-color: #6B0F1A;
-    --shadow: 0 10px 30px rgba(139, 21, 53, 0.35);
-    --shadow-hover: 0 15px 40px rgba(139, 21, 53, 0.45);
-    --font-primary: 'Poppins', sans-serif;
-    --font-secondary: 'Work Sans', sans-serif;
-}
-
-body.theme-burgundy .name {
-    font-size: 2.1em;
-}
-
 @media (max-width: 1024px) {
     .container {
         margin-top: 30px;
@@ -1786,7 +1687,7 @@ body.theme-burgundy .name {
         padding: 15px 20px;
     }
 
-    .section-header h3 {
+    .section-header .section-title {
         font-size: 1.2em;
     }
 
@@ -1871,7 +1772,7 @@ body.theme-burgundy .name {
         height: 120px;
     }
 
-    .section-header h3 {
+    .section-header .section-title {
         font-size: 1em;
     }
 
@@ -1901,7 +1802,7 @@ body.theme-burgundy .name {
         font-size: 0.85em;
     }
 
-    .section-header h3 {
+    .section-header .section-title {
         font-size: 0.95em;
     }
 

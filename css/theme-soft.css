@@ -144,7 +144,7 @@ body.theme-soft .section-header {
     background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-color) 100%);
 }
 
-body.theme-soft .section-header h3 {
+body.theme-soft .section-header .section-title {
     font-weight: 700;
     color: var(--text-color);
     background: none;
@@ -152,7 +152,7 @@ body.theme-soft .section-header h3 {
     animation: none;
 }
 
-body.theme-soft .section-header:hover h3 {
+body.theme-soft .section-header:hover .section-title {
     animation: none;
     color: var(--secondary-color);
 }

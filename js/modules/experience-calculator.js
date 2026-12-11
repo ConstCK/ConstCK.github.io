@@ -78,17 +78,24 @@ export function formatExperienceValue(totalMonths) {
     return String(years);
 }
 
-function ruExperienceLabel(value) {
-    const hasPlus = value.includes('+');
-    const years = parseInt(value, 10);
+function ruYearsWord(years) {
+    const mod10 = years % 10;
+    const mod100 = years % 100;
 
-    if (!hasPlus && years === 1) {
-        return '1 год';
+    if (mod10 === 1 && mod100 !== 11) {
+        return 'год';
     }
-    if (!hasPlus && years >= 2 && years <= 4) {
-        return `${value} года`;
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) {
+        return 'года';
     }
-    return `${value} лет`;
+    return 'лет';
+}
+
+function ruExperienceLabel(value) {
+    if (value.includes('+')) {
+        return `${value} лет`;
+    }
+    return `${value} ${ruYearsWord(parseInt(value, 10))}`;
 }
 
 function enExperienceLabel(value) {
@@ -97,22 +104,6 @@ function enExperienceLabel(value) {
         return '1 year';
     }
     return `${value} years`;
-}
-
-function ruTooltipLabel(value) {
-    const hasPlus = value.includes('+');
-    const years = parseInt(value, 10);
-
-    if (!hasPlus && years === 1) {
-        return '1 год';
-    }
-    if (!hasPlus && years >= 2 && years <= 4) {
-        return `${value} года`;
-    }
-    if (hasPlus) {
-        return `${value} года`;
-    }
-    return `${value} лет`;
 }
 
 /**
@@ -132,20 +123,12 @@ export function calculateExperienceValue() {
     return formatExperienceValue(getTotalMonths(intervals));
 }
 
-function enTooltipLabel(value) {
-    const years = parseInt(value, 10);
-    if (!value.includes('+') && years === 1) {
-        return '1 year';
-    }
-    return `${value} years`;
-}
-
 function buildExperienceLabels(value) {
     return {
         ru: ruExperienceLabel(value),
         en: enExperienceLabel(value),
-        tooltipRu: `Backend разработка, ${ruTooltipLabel(value)} опыта`,
-        tooltipEn: `Backend development, ${enTooltipLabel(value)} experience`,
+        tooltipRu: `Backend разработка, ${ruExperienceLabel(value)} опыта`,
+        tooltipEn: `Backend development, ${enExperienceLabel(value)} experience`,
     };
 }
 

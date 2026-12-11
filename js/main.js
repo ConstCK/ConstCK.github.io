@@ -1,4 +1,3 @@
-import { CONFIG } from './config.js';
 import './modules/storage-manager.js';
 import './modules/theme-manager.js';
 import './modules/language-switcher.js';

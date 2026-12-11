@@ -1,14 +1,14 @@
 body.theme-malachite {
-    --primary-color: #0A4D43;
-    --secondary-color: #1FA882;
-    --accent-color: #7EEBC8;
-    --bg-color: #F8FDFA;
-    --bg-secondary: #DDF5EC;
-    --text-color: #0A3D35;
-    --text-secondary: #1A705F;
-    --border-color: #8AD9BE;
-    --shadow: 0 6px 20px rgba(10, 77, 67, 0.1);
-    --shadow-hover: 0 10px 32px rgba(10, 77, 67, 0.16);
+    --primary-color: #0F544A;
+    --secondary-color: #1BAA8A;
+    --accent-color: #7FD8BE;
+    --bg-color: #FDFBF7;
+    --bg-secondary: #E8F4F1;
+    --text-color: #0F544A;
+    --text-secondary: #1BAA8A;
+    --border-color: #7FD8BE;
+    --shadow: 0 10px 30px rgba(15, 84, 74, 0.12);
+    --shadow-hover: 0 15px 40px rgba(15, 84, 74, 0.18);
     --font-primary: 'Poppins', sans-serif;
     --font-secondary: 'Work Sans', sans-serif;
     --radius-small: 10px;

@@ -277,7 +277,7 @@ body.theme-malachite .section-header:focus-within {
     box-shadow: var(--malachite-focus-highlight-sm);
 }
 
-body.theme-malachite .section-header h3 {
+body.theme-malachite .section-header .section-title {
     background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--accent-color));
     background-size: 200% auto;
     -webkit-background-clip: text;
@@ -285,7 +285,7 @@ body.theme-malachite .section-header h3 {
     background-clip: text;
 }
 
-body.theme-malachite .section-header:hover h3 {
+body.theme-malachite .section-header:hover .section-title {
     animation: malachiteShimmer 2.5s linear infinite;
 }
 

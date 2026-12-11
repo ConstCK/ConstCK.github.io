@@ -44,6 +44,7 @@ export class UIComponents {
         }, CONFIG.SCROLL_THROTTLE_DELAY));
 
         document.body.appendChild(this.backToTopButton);
+        this.updateBackToTopButton();
     }
 
     updateBackToTopButton() {
@@ -80,7 +81,10 @@ export class UIComponents {
 
             if (content) {
                 header.classList.add('active');
+                header.setAttribute('aria-expanded', 'true');
                 content.classList.add('active');
+                content.setAttribute('aria-hidden', 'false');
+                content.removeAttribute('inert');
             }
         });
 

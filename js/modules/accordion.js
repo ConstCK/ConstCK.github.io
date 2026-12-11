@@ -40,6 +40,7 @@ export class Accordion {
         content.classList.toggle('active', isOpen);
         header.setAttribute('aria-expanded', isOpen);
         content.setAttribute('aria-hidden', !isOpen);
+        content.toggleAttribute('inert', !isOpen);
 
         if (isOpen && withScroll) {
             setTimeout(() => {
@@ -92,12 +93,6 @@ export class Accordion {
                 }
             });
 
-            header.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    header.click();
-                }
-            });
         });
     }
 }

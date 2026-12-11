@@ -25,7 +25,7 @@
     <meta name="author" content="Капаневс Константин Константинович">
 </head>
 
-<body>
+<body class="theme-malachite">
     <div class="container">
         <!-- Переключатель цветовых схем -->
         <nav class="theme-switcher" role="navigation" aria-label="Theme and language selection">
@@ -101,13 +101,15 @@
 
         <!-- Навыки и компетенции -->
         <section class="cv-section" aria-labelledby="skills-heading">
-            <div class="section-header" data-section="skills" role="button" aria-expanded="false" aria-controls="skills"
-                tabindex="0">
-                <h3 id="skills-heading" data-ru="Навыки и компетенции" data-en="Skills and Competencies">Навыки и
-                    компетенции</h3>
-                <span class="toggle-icon" aria-hidden="true">▼</span>
-            </div>
-            <div class="section-content" id="skills" role="region" aria-hidden="true">
+            <h3 class="section-heading" id="skills-heading">
+                <button class="section-header" data-section="skills" aria-expanded="false" aria-controls="skills"
+                    type="button">
+                    <span class="section-title" data-ru="Навыки и компетенции"
+                        data-en="Skills and Competencies">Навыки и компетенции</span>
+                    <span class="toggle-icon" aria-hidden="true">▼</span>
+                </button>
+            </h3>
+            <div class="section-content" id="skills" role="region" aria-hidden="true" inert>
                 <div class="skills-grid">
                     <div class="skill-group">
                         <h4 data-ru="Общие навыки" data-en="General Skills">Общие навыки</h4>
@@ -263,12 +265,14 @@
 
         <!-- Опыт работы -->
         <section class="cv-section" aria-labelledby="experience-heading">
-            <div class="section-header" data-section="experience" role="button" aria-expanded="false"
-                aria-controls="experience" tabindex="0">
-                <h3 id="experience-heading" data-ru="Опыт работы" data-en="Work Experience">Опыт работы</h3>
-                <span class="toggle-icon" aria-hidden="true">▼</span>
-            </div>
-            <div class="section-content" id="experience" role="region" aria-hidden="true">
+            <h3 class="section-heading" id="experience-heading">
+                <button class="section-header" data-section="experience" aria-expanded="false"
+                    aria-controls="experience" type="button">
+                    <span class="section-title" data-ru="Опыт работы" data-en="Work Experience">Опыт работы</span>
+                    <span class="toggle-icon" aria-hidden="true">▼</span>
+                </button>
+            </h3>
+            <div class="section-content" id="experience" role="region" aria-hidden="true" inert>
                 <!-- ООО "Эффектив Мобайл" -->
                 <div class="experience-item">
                     <div class="experience-header">
@@ -634,12 +638,14 @@
 
         <!-- Образование -->
         <section class="cv-section" aria-labelledby="education-heading">
-            <div class="section-header" data-section="education" role="button" aria-expanded="false"
-                aria-controls="education" tabindex="0">
-                <h3 id="education-heading" data-ru="Образование" data-en="Education">Образование</h3>
-                <span class="toggle-icon" aria-hidden="true">▼</span>
-            </div>
-            <div class="section-content" id="education" role="region" aria-hidden="true">
+            <h3 class="section-heading" id="education-heading">
+                <button class="section-header" data-section="education" aria-expanded="false"
+                    aria-controls="education" type="button">
+                    <span class="section-title" data-ru="Образование" data-en="Education">Образование</span>
+                    <span class="toggle-icon" aria-hidden="true">▼</span>
+                </button>
+            </h3>
+            <div class="section-content" id="education" role="region" aria-hidden="true" inert>
                 <div class="education-item">
                     <div class="education-header">
                         <h4>SkillFactory</h4>
@@ -669,12 +675,14 @@
 
         <!-- О себе -->
         <section class="cv-section" aria-labelledby="about-heading">
-            <div class="section-header" data-section="about" role="button" aria-expanded="false" aria-controls="about"
-                tabindex="0">
-                <h3 id="about-heading" data-ru="О себе" data-en="About Me">О себе</h3>
-                <span class="toggle-icon" aria-hidden="true">▼</span>
-            </div>
-            <div class="section-content" id="about" role="region" aria-hidden="true">
+            <h3 class="section-heading" id="about-heading">
+                <button class="section-header" data-section="about" aria-expanded="false" aria-controls="about"
+                    type="button">
+                    <span class="section-title" data-ru="О себе" data-en="About Me">О себе</span>
+                    <span class="toggle-icon" aria-hidden="true">▼</span>
+                </button>
+            </h3>
+            <div class="section-content" id="about" role="region" aria-hidden="true" inert>
                 <p data-ru="Начал изучать Python в 2019 году, а в 2020 расширил стек JavaScript, HTML и CSS. В процессе разработки веб‑приложений понял, что наибольшее профессиональное удовлетворение мне приносит backend‑разработка, поэтому сфокусировался на углублённом изучении Python и связанных технологий. При этом готов выполнять fullstack‑задачи, когда это необходимо для проекта."
                     data-en="I started learning Python in 2019, and in 2020 expanded my stack with JavaScript, HTML, and CSS. While developing web applications, I realized that backend development brings me the greatest professional satisfaction, so I focused on in-depth study of Python and related technologies. I am also ready to take on fullstack tasks when the project requires it.">
                     Начал изучать Python в 2019 году, а в 2020 расширил стек JavaScript, HTML и CSS. В процессе разработки
@@ -703,14 +711,15 @@
 
         <!-- Технически сложные задачи -->
         <section class="cv-section" aria-labelledby="challenges-heading">
-            <div class="section-header" data-section="challenges" role="button" aria-expanded="false"
-                aria-controls="challenges" tabindex="0">
-                <h3 id="challenges-heading" data-ru="Технические вызовы и цели"
-                    data-en="Technical Challenges and Goals">Технические вызовы и
-                    цели</h3>
-                <span class="toggle-icon" aria-hidden="true">▼</span>
-            </div>
-            <div class="section-content" id="challenges" role="region" aria-hidden="true">
+            <h3 class="section-heading" id="challenges-heading">
+                <button class="section-header" data-section="challenges" aria-expanded="false"
+                    aria-controls="challenges" type="button">
+                    <span class="section-title" data-ru="Технические вызовы и цели"
+                        data-en="Technical Challenges and Goals">Технические вызовы и цели</span>
+                    <span class="toggle-icon" aria-hidden="true">▼</span>
+                </button>
+            </h3>
+            <div class="section-content" id="challenges" role="region" aria-hidden="true" inert>
                 <div class="challenge-block">
                     <h4 data-ru="Самая технически сложная задача" data-en="Most Technically Challenging Task">Самая
                         технически сложная задача</h4>

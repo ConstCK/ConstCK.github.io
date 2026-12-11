@@ -17,22 +17,23 @@ export class KeyboardShortcuts {
 
         if (!isModifierPressed) return;
 
-        if (e.key === CONFIG.KEYBOARD_SHORTCUTS.PRINT) {
+        // Use e.code instead of e.key so shortcuts work on non-Latin layouts.
+        if (e.code === CONFIG.KEYBOARD_SHORTCUTS.PRINT) {
             e.preventDefault();
             this.printCV();
         }
 
-        if (e.key === CONFIG.KEYBOARD_SHORTCUTS.THEME_SWITCH) {
+        if (e.code === CONFIG.KEYBOARD_SHORTCUTS.THEME_SWITCH) {
             e.preventDefault();
             themeManager.nextTheme();
         }
 
-        if (e.key === CONFIG.KEYBOARD_SHORTCUTS.OPEN_ALL) {
+        if (e.code === CONFIG.KEYBOARD_SHORTCUTS.OPEN_ALL) {
             e.preventDefault();
             accordion.openAll();
         }
 
-        if (e.shiftKey && e.key === CONFIG.KEYBOARD_SHORTCUTS.CLOSE_ALL) {
+        if (e.shiftKey && e.code === CONFIG.KEYBOARD_SHORTCUTS.CLOSE_ALL) {
             e.preventDefault();
             accordion.closeAll();
         }
