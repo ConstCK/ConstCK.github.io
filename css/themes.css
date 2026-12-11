@@ -1,125 +1,94 @@
-body.theme-malachite {
-    --primary-color: #0F544A;
-    --secondary-color: #1BAA8A;
-    --accent-color: #7FD8BE;
-    --bg-color: #FDFBF7;
-    --bg-secondary: #E8F4F1;
-    --text-color: #0F544A;
-    --text-secondary: #1BAA8A;
-    --border-color: #7FD8BE;
-    --shadow: 0 10px 30px rgba(15, 84, 74, 0.12);
-    --shadow-hover: 0 15px 40px rgba(15, 84, 74, 0.18);
-    --font-primary: 'Poppins', sans-serif;
-    --font-secondary: 'Work Sans', sans-serif;
+/* ==========================================================================
+   Color themes
+   Active palette: Mint Fresh · Dark SaaS Aurora · Light SaaS ·
+                   Gold & Silver · Brutal Burgundy
+   ========================================================================== */
+
+/* Mint Fresh — light wellness palette */
+body.theme-mint {
+    --primary-color: #047857;
+    --secondary-color: #10b981;
+    --accent-color: #34d399;
+    --bg-color: #eef8f4;
+    --bg-secondary: #ffffff;
+    --text-color: #134e3a;
+    --text-secondary: #4b7568;
+    --border-color: rgba(16, 185, 129, 0.2);
+    --shadow: 0 4px 20px rgba(16, 185, 129, 0.07);
+    --shadow-hover: 0 12px 30px rgba(16, 185, 129, 0.12);
+    --font-primary: 'Manrope', sans-serif;
+    --font-secondary: 'Manrope', sans-serif;
     --radius-small: 10px;
-    --radius-medium: 16px;
-    --radius-large: 22px;
-    --transition-default: all 0.4s cubic-bezier(0.34, 1.4, 0.64, 1);
-    --malachite-glow: 0 0 0 1px rgba(126, 235, 200, 0.35), 0 6px 20px rgba(10, 77, 67, 0.12);
-    --malachite-volume: inset 0 2px 0 rgba(255, 255, 255, 0.96), inset 0 -3px 0 rgba(10, 77, 67, 0.09),
-        0 1px 0 rgba(255, 255, 255, 0.75), 0 5px 0 rgba(10, 77, 67, 0.05), 0 8px 0 rgba(31, 168, 130, 0.1),
-        0 12px 28px rgba(10, 77, 67, 0.17), 0 0 0 1px rgba(126, 235, 200, 0.42);
-    --malachite-volume-sm: inset 0 2px 0 rgba(255, 255, 255, 0.94), inset 0 -2px 0 rgba(10, 77, 67, 0.07),
-        0 2px 0 rgba(31, 168, 130, 0.1), 0 6px 16px rgba(10, 77, 67, 0.14),
-        0 0 0 1px rgba(126, 235, 200, 0.35);
-    --malachite-volume-pill: inset 0 2px 0 rgba(255, 255, 255, 0.4), inset 0 -3px 0 rgba(10, 61, 53, 0.25),
-        0 3px 0 rgba(10, 77, 67, 0.22), 0 8px 22px rgba(10, 77, 67, 0.28);
-    --malachite-radius-rest: var(--radius-medium);
-    --malachite-rubber-transform: scale(1.012, 0.968) translate3d(0, 2px, 0);
-    --malachite-rubber-transform-sm: scale(1.01, 0.972) translate3d(0, 2px, 0);
-    --malachite-rubber-transform-pill: scale(1.012, 0.968) translate3d(0, 1px, 0);
-    --malachite-rubber-radius: 18px;
-    --malachite-rubber-radius-sm: 12px;
-    --malachite-rubber-radius-lg: 20px;
-    --malachite-rubber-radius-pill: 1.25rem;
-    --malachite-rubber-shadow: inset 0 5px 12px rgba(10, 61, 53, 0.16), inset 0 2px 4px rgba(10, 77, 67, 0.1),
-        inset 0 -2px 6px rgba(126, 235, 200, 0.1), 0 1px 3px rgba(10, 77, 67, 0.08);
-    --malachite-rubber-shadow-deep: inset 0 6px 16px rgba(10, 61, 53, 0.18), inset 0 3px 6px rgba(10, 77, 67, 0.12),
-        inset 0 -3px 8px rgba(126, 235, 200, 0.12), 0 1px 2px rgba(10, 77, 67, 0.06);
-    --malachite-focus-highlight: 0 0 0 2px rgba(126, 235, 200, 0.5), 0 0 18px rgba(126, 235, 200, 0.22);
-    --malachite-focus-highlight-sm: 0 0 0 2px rgba(126, 235, 200, 0.42), 0 0 12px rgba(126, 235, 200, 0.16);
-    --malachite-ease: cubic-bezier(0.4, 0, 0.2, 1);
-    --malachite-duration: 0.5s;
-    --malachite-transition-leaf: transform var(--malachite-duration) var(--malachite-ease),
-        box-shadow var(--malachite-duration) var(--malachite-ease),
-        border-color 0.4s var(--malachite-ease),
-        background 0.4s var(--malachite-ease),
-        filter 0.4s var(--malachite-ease);
-    --malachite-transition-round: transform var(--malachite-duration) var(--malachite-ease),
-        box-shadow var(--malachite-duration) var(--malachite-ease),
-        border-color 0.4s var(--malachite-ease),
-        background 0.4s var(--malachite-ease);
-    --malachite-transition-radius: border-radius var(--malachite-duration) var(--malachite-ease);
-    --malachite-transition-container: box-shadow 0.4s ease, border-color 0.4s ease, background 0.4s ease;
-    /* legacy aliases */
-    --malachite-radius-deform: var(--malachite-rubber-radius);
-    --malachite-radius-deform-sm: var(--malachite-rubber-radius-sm);
-    --malachite-radius-deform-pill: var(--malachite-rubber-radius-pill);
-    --malachite-radius-deform-lg: var(--malachite-rubber-radius-lg);
-    --malachite-concave: var(--malachite-rubber-shadow);
-    --malachite-concave-deep: var(--malachite-rubber-shadow-deep);
-    --malachite-deform-transform: var(--malachite-rubber-transform);
+    --radius-medium: 14px;
+    --radius-large: 18px;
+    --transition-default: all 0.25s ease;
+    --mint-soft: #d1fae5;
+    --mint-muted: rgba(16, 185, 129, 0.14);
 }
 
-body.theme-cozy {
-    --primary-color: #7eb8f7;
-    --secondary-color: #2d5a7b;
-    --accent-color: #7ab8d4;
-    --bg-color: #1a1d24;
-    --bg-secondary: #252a33;
-    --text-color: #e4e8ec;
-    --text-secondary: #9ca3af;
-    --border-color: #3d4551;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.45);
-    --font-primary: 'Lato', sans-serif;
-    --font-secondary: 'Nunito', sans-serif;
-}
-
-body.theme-soft {
-    --primary-color: #2196F3;
-    --secondary-color: #1565C0;
-    --accent-color: #81D4FA;
-    --bg-color: #F0FAFF;
-    --bg-secondary: #E3F4FC;
-    --text-color: #0C2340;
-    --text-secondary: #1E4D7B;
-    --border-color: #90CAF9;
-    --shadow: 0 4px 8px rgba(33, 150, 243, 0.1), 0 8px 20px rgba(21, 101, 192, 0.08);
-    --shadow-hover: 0 2px 4px rgba(33, 150, 243, 0.08), 0 4px 12px rgba(21, 101, 192, 0.1);
-    --font-primary: 'Nunito', sans-serif;
-    --font-secondary: 'Lato', sans-serif;
-    --radius-small: 14px;
-    --radius-medium: 22px;
-    --radius-large: 28px;
-    --transition-default: all 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-    --soft-surface: #FFFFFF;
-    --soft-surface-hover: #EBF7FF;
-    --soft-frost: #D6EEFB;
-    --soft-ease: cubic-bezier(0.4, 0, 0.2, 1);
-    --soft-sink-transform: scale(1.012, 0.968);
-    --soft-sink-transform-sm: scale(1.01, 0.972);
-    --soft-sink-transform-pill: scale(1.012, 0.968);
-    --soft-sink-shadow: inset 0 4px 14px rgba(21, 101, 192, 0.18), 0 1px 2px rgba(33, 150, 243, 0.06);
-    --soft-sink-shadow-deep: inset 0 6px 20px rgba(21, 101, 192, 0.24), 0 1px 1px rgba(33, 150, 243, 0.05);
-    --soft-focus-highlight: 0 0 0 2px rgba(129, 212, 250, 0.5), 0 0 18px rgba(33, 150, 243, 0.22);
-    --soft-focus-highlight-sm: 0 0 0 2px rgba(129, 212, 250, 0.42), 0 0 12px rgba(33, 150, 243, 0.16);
-    --soft-transition-leaf: transform 0.5s var(--soft-ease), box-shadow 0.5s var(--soft-ease),
-        border-color 0.4s var(--soft-ease), background 0.4s var(--soft-ease), filter 0.4s var(--soft-ease);
-    --soft-transition-container: box-shadow 0.4s ease, border-color 0.4s ease, background 0.4s ease;
-    --soft-volume: inset 0 2px 0 rgba(255, 255, 255, 1), inset 0 -2px 0 rgba(21, 101, 192, 0.1),
-        0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 0 rgba(33, 150, 243, 0.14), 0 10px 28px rgba(21, 101, 192, 0.2);
-    --soft-volume-sm: inset 0 2px 0 rgba(255, 255, 255, 0.98), inset 0 -1px 0 rgba(21, 101, 192, 0.08),
-        0 2px 0 rgba(33, 150, 243, 0.12), 0 6px 18px rgba(33, 150, 243, 0.18);
-    --soft-volume-pill: inset 0 2px 0 rgba(255, 255, 255, 0.45), inset 0 -2px 0 rgba(13, 71, 161, 0.22),
-        0 3px 0 rgba(13, 71, 161, 0.28), 0 8px 20px rgba(33, 150, 243, 0.35);
-}
-
-body.theme-soft .name {
+body.theme-mint .name {
     font-size: 2.05em;
-    font-weight: 600;
+    font-weight: 700;
+    letter-spacing: -0.025em;
 }
 
+/* Dark SaaS Aurora — dark product palette */
+body.theme-dark-saas {
+    --primary-color: #22d3ee;
+    --secondary-color: #a78bfa;
+    --accent-color: #4ade80;
+    --bg-color: #09090b;
+    --bg-secondary: #18181b;
+    --text-color: #fafafa;
+    --text-secondary: #a1a1aa;
+    --border-color: #3f3f46;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.55);
+    --font-primary: 'Inter', sans-serif;
+    --font-secondary: 'Inter', sans-serif;
+    --radius-small: 8px;
+    --radius-medium: 12px;
+    --radius-large: 16px;
+    --transition-default: all 0.22s ease;
+    --surface-2: #27272a;
+    --mono: 'JetBrains Mono', monospace;
+}
+
+body.theme-dark-saas .name {
+    font-size: 2.35em;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+/* Light SaaS — Stripe-style light palette */
+body.theme-light-saas {
+    --primary-color: #635bff;
+    --secondary-color: #4f46e5;
+    --accent-color: #0d9488;
+    --bg-color: #f6f9fc;
+    --bg-secondary: #ffffff;
+    --text-color: #0a2540;
+    --text-secondary: #425466;
+    --border-color: #e3e8ee;
+    --shadow: 0 1px 3px rgba(10, 37, 64, 0.04);
+    --shadow-hover: 0 8px 24px rgba(10, 37, 64, 0.08);
+    --font-primary: 'Inter', sans-serif;
+    --font-secondary: 'Inter', sans-serif;
+    --radius-small: 6px;
+    --radius-medium: 8px;
+    --radius-large: 12px;
+    --transition-default: all 0.2s ease;
+    --saas-accent-soft: rgba(99, 91, 255, 0.08);
+    --saas-line: #e3e8ee;
+}
+
+body.theme-light-saas .name {
+    font-size: 2.4em;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+/* Gold & Silver — unchanged */
 body.theme-luxury {
     --primary-color: #B8860B;
     --secondary-color: #D4AF37;
@@ -139,6 +108,7 @@ body.theme-luxury .name {
     font-size: 2.1em;
 }
 
+/* Brutal Burgundy — unchanged */
 body.theme-burgundy {
     --primary-color: #8B1535;
     --secondary-color: #5C0E24;
@@ -156,4 +126,52 @@ body.theme-burgundy {
 
 body.theme-burgundy .name {
     font-size: 2.1em;
+}
+
+/*
+ * Theme selectors are more specific than the responsive rules in styles.css,
+ * so repeat the name sizes here to keep all themes responsive.
+ */
+@media (max-width: 1024px) {
+
+    body.theme-mint .name,
+    body.theme-dark-saas .name,
+    body.theme-light-saas .name,
+    body.theme-luxury .name,
+    body.theme-burgundy .name {
+        font-size: 2em;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body.theme-mint .name,
+    body.theme-dark-saas .name,
+    body.theme-light-saas .name,
+    body.theme-luxury .name,
+    body.theme-burgundy .name {
+        font-size: 1.6em;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body.theme-mint .name,
+    body.theme-dark-saas .name,
+    body.theme-light-saas .name,
+    body.theme-luxury .name,
+    body.theme-burgundy .name {
+        font-size: 1.25em;
+    }
+}
+
+@media (max-width: 360px) {
+
+    body.theme-mint .name,
+    body.theme-dark-saas .name,
+    body.theme-light-saas .name,
+    body.theme-luxury .name,
+    body.theme-burgundy .name {
+        font-size: 1.15em;
+    }
 }

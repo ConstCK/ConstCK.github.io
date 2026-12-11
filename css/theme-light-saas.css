@@ -1,0 +1,394 @@
+/*
+ * Light SaaS — clean Stripe-style light theme.
+ * Palette and typography inspired by template 12 (Light SaaS).
+ */
+
+body.theme-light-saas {
+    background:
+        radial-gradient(ellipse at 50% -10%, rgba(99, 91, 255, 0.08) 0%, transparent 55%),
+        var(--bg-color);
+}
+
+body.theme-light-saas::before {
+    background-image:
+        radial-gradient(circle at 25% 25%, rgba(99, 91, 255, 0.06) 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 75% 65%, rgba(13, 148, 136, 0.05) 0 1.5px, transparent 2.5px);
+    background-size: 80px 80px, 110px 110px;
+    opacity: 0.5;
+    animation: none;
+}
+
+/* Header */
+
+body.theme-light-saas .cv-header {
+    background: linear-gradient(180deg, #ffffff 0%, #f9fbff 100%);
+    color: var(--text-color);
+    border: 1px solid var(--saas-line);
+    border-radius: var(--radius-large);
+    box-shadow: 0 12px 32px rgba(10, 37, 64, 0.06), 0 1px 3px rgba(10, 37, 64, 0.04);
+}
+
+body.theme-light-saas .cv-header::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 4px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(90deg, #635bff 0%, #7c6cff 55%, #0d9488 100%);
+    opacity: 1;
+    background-size: auto;
+    pointer-events: none;
+}
+
+body.theme-light-saas .name {
+    color: var(--text-color);
+    text-shadow: none;
+}
+
+body.theme-light-saas .position {
+    color: var(--primary-color);
+    opacity: 1;
+    font-weight: 500;
+}
+
+body.theme-light-saas .contact-info {
+    color: var(--text-secondary);
+}
+
+body.theme-light-saas .contact-info strong {
+    color: var(--text-color);
+}
+
+body.theme-light-saas .contact-info > span {
+    padding: 6px 12px;
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(10, 37, 64, 0.04);
+}
+
+body.theme-light-saas .telegram-link,
+body.theme-light-saas .github-link {
+    color: var(--primary-color);
+    background: var(--saas-accent-soft);
+    border: 1px solid rgba(99, 91, 255, 0.16);
+    border-radius: 6px;
+}
+
+body.theme-light-saas .telegram-link:hover,
+body.theme-light-saas .github-link:hover {
+    background: rgba(99, 91, 255, 0.14);
+    color: #4f46e5;
+    transform: none;
+}
+
+body.theme-light-saas .photo-placeholder {
+    background: #ffffff;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 1px var(--saas-line), 0 0 0 6px rgba(99, 91, 255, 0.08),
+        0 10px 28px rgba(10, 37, 64, 0.12);
+    backdrop-filter: none;
+}
+
+/* Theme switcher */
+
+body.theme-light-saas .theme-switcher {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+body.theme-light-saas .theme-btn {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+body.theme-light-saas .theme-btn:hover {
+    background: #f1f5f9;
+    box-shadow: 0 3px 8px rgba(10, 37, 64, 0.08);
+    transform: translateY(-2px);
+}
+
+body.theme-light-saas .theme-btn.active {
+    border-color: var(--primary-color);
+    background: var(--saas-accent-soft);
+    box-shadow: 0 0 0 1px rgba(99, 91, 255, 0.22);
+}
+
+body.theme-light-saas .lang-btn,
+body.theme-light-saas .pdf-btn {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    box-shadow: none;
+    color: var(--text-color);
+}
+
+body.theme-light-saas .lang-btn:hover,
+body.theme-light-saas .pdf-btn:hover {
+    background: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(99, 91, 255, 0.2);
+}
+
+/* Skill summary */
+
+body.theme-light-saas .skill-badge {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(10, 37, 64, 0.04);
+}
+
+body.theme-light-saas .skill-badge:hover,
+body.theme-light-saas .skill-badge:focus-visible {
+    animation: none;
+    transform: translateY(-2px);
+    border-color: rgba(99, 91, 255, 0.35);
+    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.08);
+}
+
+body.theme-light-saas .skill-badge::before {
+    display: none;
+}
+
+body.theme-light-saas .skill-label {
+    color: var(--text-secondary);
+    letter-spacing: 0.08em;
+}
+
+body.theme-light-saas .skill-value {
+    background: linear-gradient(135deg, #635bff, #4f46e5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Sections */
+
+body.theme-light-saas .cv-section {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(10, 37, 64, 0.04);
+}
+
+body.theme-light-saas .cv-section:hover {
+    transform: none;
+    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.07);
+}
+
+body.theme-light-saas .cv-section::before {
+    width: 3px;
+    background: var(--primary-color);
+    opacity: 0;
+}
+
+body.theme-light-saas .cv-section:hover::before {
+    opacity: 1;
+}
+
+body.theme-light-saas .section-header {
+    background: #ffffff;
+    border-left-color: transparent;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .section-header:hover,
+body.theme-light-saas .section-header:focus-within {
+    background: #f6f9fc;
+    border-left-color: transparent;
+}
+
+body.theme-light-saas .toggle-icon {
+    color: var(--primary-color);
+}
+
+body.theme-light-saas .section-content {
+    background: #f8fafc;
+}
+
+body.theme-light-saas .section-content::before {
+    display: none;
+}
+
+body.theme-light-saas .skill-group {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .skill-group:hover,
+body.theme-light-saas .skill-group:focus-within {
+    border-color: rgba(99, 91, 255, 0.3);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.05);
+}
+
+body.theme-light-saas .skill-group h4 {
+    color: var(--text-color);
+    background: #f1f5f9;
+    border-left: 3px solid var(--primary-color);
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .skill-group h4:hover,
+body.theme-light-saas .skill-group h4:focus-visible {
+    transform: none;
+    box-shadow: none;
+    border-left-width: 3px;
+}
+
+body.theme-light-saas .skill-group li {
+    color: var(--text-secondary);
+}
+
+body.theme-light-saas .skill-group li:hover {
+    color: var(--primary-color);
+    transform: none;
+}
+
+/* Tags, periods and inline highlights */
+
+body.theme-light-saas .tech-tags span {
+    background: var(--saas-accent-soft);
+    color: var(--primary-color);
+    border: 1px solid rgba(99, 91, 255, 0.16);
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .tech-tags span:hover,
+body.theme-light-saas .tech-tags span:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(99, 91, 255, 0.12);
+    filter: none;
+}
+
+body.theme-light-saas .period {
+    background: #eef2ff;
+    color: #4f46e5;
+    border: 1px solid rgba(99, 91, 255, 0.16);
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .period:hover,
+body.theme-light-saas .period:focus-visible {
+    transform: none;
+    box-shadow: 0 3px 8px rgba(99, 91, 255, 0.1);
+}
+
+body.theme-light-saas mark.tech-highlight {
+    background: #eef2ff;
+    color: #4f46e5;
+    border: 1px solid rgba(99, 91, 255, 0.16);
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+body.theme-light-saas mark.tech-highlight:hover,
+body.theme-light-saas mark.tech-highlight:focus-visible {
+    transform: none;
+    box-shadow: 0 3px 8px rgba(99, 91, 255, 0.12);
+}
+
+/* Experience, projects, education */
+
+body.theme-light-saas .experience-item {
+    border-bottom: 1px solid var(--saas-line);
+}
+
+body.theme-light-saas .experience-header h4,
+body.theme-light-saas .challenge-block h4,
+body.theme-light-saas .tech-stack strong {
+    color: var(--primary-color);
+}
+
+body.theme-light-saas .project,
+body.theme-light-saas .education-item,
+body.theme-light-saas .challenge-block {
+    background: #ffffff;
+    border: 1px solid var(--saas-line);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(10, 37, 64, 0.04);
+}
+
+body.theme-light-saas .project:hover,
+body.theme-light-saas .education-item:hover,
+body.theme-light-saas .challenge-block:hover {
+    transform: none;
+    box-shadow: 0 6px 18px rgba(10, 37, 64, 0.07);
+    border-color: rgba(99, 91, 255, 0.28);
+}
+
+body.theme-light-saas .tech-stack {
+    background: #f8fafc;
+    border-left: 3px solid var(--accent-color);
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+body.theme-light-saas .tech-stack:hover,
+body.theme-light-saas .tech-stack:focus-within {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.06);
+}
+
+body.theme-light-saas .back-to-top {
+    background: linear-gradient(135deg, #635bff, #0d9488);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 8px 24px rgba(99, 91, 255, 0.28);
+}
+
+/* Print */
+
+@media print {
+    body.theme-light-saas {
+        background: #ffffff !important;
+    }
+
+    body.theme-light-saas::before {
+        display: none !important;
+    }
+
+    body.theme-light-saas .cv-header {
+        background: #ffffff !important;
+        color: #111111 !important;
+        border: 1px solid #cccccc;
+        box-shadow: none !important;
+    }
+
+    body.theme-light-saas .cv-header::after {
+        display: none !important;
+    }
+
+    body.theme-light-saas .name,
+    body.theme-light-saas .position,
+    body.theme-light-saas .contact-info,
+    body.theme-light-saas .contact-info strong,
+    body.theme-light-saas .telegram-link,
+    body.theme-light-saas .github-link {
+        color: #111111 !important;
+        text-shadow: none !important;
+    }
+
+    body.theme-light-saas .contact-info > span,
+    body.theme-light-saas .telegram-link,
+    body.theme-light-saas .github-link {
+        background: #ffffff !important;
+        border: 1px solid #cccccc !important;
+    }
+
+    body.theme-light-saas .section-header .section-title,
+    body.theme-light-saas .skill-value {
+        background: none !important;
+        color: #111111 !important;
+        -webkit-text-fill-color: #111111 !important;
+    }
+}

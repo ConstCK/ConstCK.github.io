@@ -1,0 +1,380 @@
+/*
+ * Mint Fresh — light wellness theme.
+ * Palette and restraint inspired by template 03 (Mint Fresh).
+ */
+
+body.theme-mint {
+    background:
+        radial-gradient(circle at 0% 100%, rgba(16, 185, 129, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 100% 0%, rgba(110, 231, 183, 0.18) 0%, transparent 38%),
+        var(--bg-color);
+}
+
+body.theme-mint::before {
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(16, 185, 129, 0.12) 0 2px, transparent 3px),
+        radial-gradient(circle at 80% 70%, rgba(5, 150, 105, 0.08) 0 2px, transparent 3px);
+    background-size: 96px 96px, 128px 128px;
+    opacity: 0.35;
+    animation: none;
+}
+
+/* Header */
+
+body.theme-mint .cv-header {
+    background: linear-gradient(145deg, #ffffff 0%, #f0fdf9 55%, #dcfce7 100%);
+    color: var(--text-color);
+    border: 1px solid rgba(16, 185, 129, 0.22);
+    border-radius: var(--radius-large);
+    box-shadow: 0 18px 40px rgba(16, 185, 129, 0.12), 0 2px 8px rgba(19, 78, 58, 0.05);
+}
+
+body.theme-mint .cv-header::after {
+    display: none;
+}
+
+body.theme-mint .name {
+    color: var(--text-color);
+    text-shadow: none;
+}
+
+body.theme-mint .position {
+    color: #047857;
+    opacity: 1;
+    font-weight: 500;
+}
+
+body.theme-mint .contact-info {
+    color: var(--text-secondary);
+}
+
+body.theme-mint .contact-info strong {
+    color: var(--text-color);
+}
+
+body.theme-mint .contact-info > span {
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(16, 185, 129, 0.18);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(16, 185, 129, 0.06);
+}
+
+body.theme-mint .telegram-link,
+body.theme-mint .github-link {
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: 6px;
+}
+
+body.theme-mint .telegram-link:hover,
+body.theme-mint .github-link:hover {
+    background: #d1fae5;
+    color: #065f46;
+    transform: none;
+}
+
+body.theme-mint .photo-placeholder {
+    background: #ffffff;
+    border: 3px solid rgba(16, 185, 129, 0.35);
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.1), 0 10px 28px rgba(16, 185, 129, 0.16);
+    backdrop-filter: none;
+}
+
+/* Theme switcher */
+
+body.theme-mint .theme-switcher {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(16, 185, 129, 0.18);
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.1);
+    backdrop-filter: blur(12px);
+}
+
+body.theme-mint .theme-btn {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+body.theme-mint .theme-btn:hover {
+    background: #ecfdf5;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.12);
+    transform: translateY(-2px);
+}
+
+body.theme-mint .theme-btn.active {
+    border-color: var(--secondary-color);
+    background: #ecfdf5;
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.25);
+}
+
+body.theme-mint .lang-btn,
+body.theme-mint .pdf-btn {
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.22);
+    box-shadow: none;
+    color: var(--text-color);
+}
+
+body.theme-mint .lang-btn:hover,
+body.theme-mint .pdf-btn:hover {
+    background: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+/* Skill summary */
+
+body.theme-mint .skill-badge {
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.18);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.06);
+}
+
+body.theme-mint .skill-badge:hover,
+body.theme-mint .skill-badge:focus-visible {
+    animation: none;
+    transform: translateY(-3px);
+    border-color: rgba(16, 185, 129, 0.35);
+    box-shadow: 0 10px 26px rgba(16, 185, 129, 0.12);
+}
+
+body.theme-mint .skill-badge::before {
+    display: none;
+}
+
+body.theme-mint .skill-label {
+    color: var(--text-secondary);
+    letter-spacing: 0.08em;
+}
+
+body.theme-mint .skill-value {
+    background: linear-gradient(135deg, #047857, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Sections */
+
+body.theme-mint .cv-section {
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.14);
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.05);
+}
+
+body.theme-mint .cv-section:hover {
+    transform: none;
+    box-shadow: 0 12px 30px rgba(16, 185, 129, 0.1);
+}
+
+body.theme-mint .cv-section::before {
+    width: 3px;
+    background: var(--secondary-color);
+    opacity: 0;
+}
+
+body.theme-mint .cv-section:hover::before {
+    opacity: 0.8;
+}
+
+body.theme-mint .section-header {
+    background: #ffffff;
+    border-left-color: transparent;
+    border-radius: 18px;
+    box-shadow: none;
+}
+
+body.theme-mint .section-header:hover,
+body.theme-mint .section-header:focus-within {
+    background: #f0fdf9;
+    border-left-color: transparent;
+}
+
+body.theme-mint .toggle-icon {
+    color: var(--secondary-color);
+}
+
+body.theme-mint .section-content {
+    background: #fafffe;
+}
+
+body.theme-mint .section-content::before {
+    display: none;
+}
+
+body.theme-mint .skill-group {
+    background: #f8fffc;
+    border: 1px solid rgba(16, 185, 129, 0.14);
+    border-radius: 14px;
+    box-shadow: none;
+}
+
+body.theme-mint .skill-group:hover,
+body.theme-mint .skill-group:focus-within {
+    border-color: rgba(16, 185, 129, 0.3);
+    box-shadow: 0 8px 20px rgba(16, 185, 129, 0.08);
+}
+
+body.theme-mint .skill-group h4 {
+    color: #047857;
+    background: linear-gradient(135deg, #d1fae5, #ecfdf5);
+    border-left: 3px solid var(--secondary-color);
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+body.theme-mint .skill-group h4:hover,
+body.theme-mint .skill-group h4:focus-visible {
+    transform: none;
+    box-shadow: none;
+    border-left-width: 3px;
+}
+
+body.theme-mint .skill-group li {
+    color: var(--text-secondary);
+}
+
+body.theme-mint .skill-group li:hover {
+    color: #047857;
+    transform: none;
+}
+
+/* Tags, periods and inline highlights */
+
+body.theme-mint .tech-tags span {
+    background: #d1fae5;
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.28);
+    border-radius: 999px;
+    box-shadow: none;
+}
+
+body.theme-mint .tech-tags span:hover,
+body.theme-mint .tech-tags span:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.15);
+    filter: none;
+}
+
+body.theme-mint .period {
+    background: #d1fae5;
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.22);
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+body.theme-mint .period:hover,
+body.theme-mint .period:focus-visible {
+    transform: none;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.12);
+}
+
+body.theme-mint mark.tech-highlight {
+    background: #10b981;
+    color: #ffffff;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+body.theme-mint mark.tech-highlight:hover,
+body.theme-mint mark.tech-highlight:focus-visible {
+    transform: none;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+/* Experience, projects, education */
+
+body.theme-mint .experience-item {
+    border-bottom: 1px solid rgba(16, 185, 129, 0.14);
+}
+
+body.theme-mint .experience-header h4,
+body.theme-mint .challenge-block h4,
+body.theme-mint .tech-stack strong {
+    color: #047857;
+}
+
+body.theme-mint .project,
+body.theme-mint .education-item,
+body.theme-mint .challenge-block {
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.14);
+    border-left: 3px solid var(--secondary-color);
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.04);
+}
+
+body.theme-mint .project:hover,
+body.theme-mint .education-item:hover,
+body.theme-mint .challenge-block:hover {
+    transform: translateX(2px);
+    box-shadow: 0 8px 20px rgba(16, 185, 129, 0.08);
+}
+
+body.theme-mint .tech-stack {
+    background: #f0fdf9;
+    border-left: 3px solid var(--secondary-color);
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+body.theme-mint .tech-stack:hover,
+body.theme-mint .tech-stack:focus-within {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.08);
+}
+
+body.theme-mint .back-to-top {
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.28);
+}
+
+/* Print */
+
+@media print {
+    body.theme-mint {
+        background: #ffffff !important;
+    }
+
+    body.theme-mint::before {
+        display: none !important;
+    }
+
+    body.theme-mint .cv-header {
+        background: #ffffff !important;
+        color: #111111 !important;
+        border: 1px solid #cccccc;
+        box-shadow: none !important;
+    }
+
+    body.theme-mint .name,
+    body.theme-mint .position,
+    body.theme-mint .contact-info,
+    body.theme-mint .contact-info strong,
+    body.theme-mint .telegram-link,
+    body.theme-mint .github-link {
+        color: #111111 !important;
+        text-shadow: none !important;
+    }
+
+    body.theme-mint .contact-info > span,
+    body.theme-mint .telegram-link,
+    body.theme-mint .github-link {
+        background: #ffffff !important;
+        border: 1px solid #cccccc !important;
+    }
+
+    body.theme-mint .section-header .section-title,
+    body.theme-mint .skill-value {
+        background: none !important;
+        color: #111111 !important;
+        -webkit-text-fill-color: #111111 !important;
+    }
+}

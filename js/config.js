@@ -1,6 +1,6 @@
 export const CONFIG = {
-    THEMES: ['malachite', 'cozy', 'soft', 'luxury', 'burgundy'],
-    DEFAULT_THEME: 'malachite',
+    THEMES: ['mint', 'dark-saas', 'light-saas', 'luxury', 'burgundy'],
+    DEFAULT_THEME: 'mint',
 
     LANGUAGES: ['ru', 'en'],
     DEFAULT_LANGUAGE: 'ru',

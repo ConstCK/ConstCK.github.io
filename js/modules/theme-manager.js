@@ -13,12 +13,19 @@ export class ThemeManager {
     init() {
         let savedTheme = storage.get(CONFIG.STORAGE_KEYS.THEME);
 
-        if (savedTheme === 'art') {
-            savedTheme = 'soft';
+        const legacyThemes = {
+            malachite: 'mint',
+            cozy: 'dark-saas',
+            soft: 'light-saas',
+            art: 'light-saas'
+        };
+
+        if (legacyThemes[savedTheme]) {
+            savedTheme = legacyThemes[savedTheme];
         }
 
         if (!savedTheme && !storage.has(CONFIG.STORAGE_KEYS.THEME_MANUAL)) {
-            savedTheme = prefersDarkMode() ? 'cozy' : CONFIG.DEFAULT_THEME;
+            savedTheme = prefersDarkMode() ? 'dark-saas' : CONFIG.DEFAULT_THEME;
         } else if (!savedTheme) {
             savedTheme = CONFIG.DEFAULT_THEME;
         }
@@ -78,7 +85,7 @@ export class ThemeManager {
         if (window.matchMedia) {
             window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
                 if (!storage.get(CONFIG.STORAGE_KEYS.THEME_MANUAL)) {
-                    const newTheme = e.matches ? 'cozy' : 'malachite';
+                    const newTheme = e.matches ? 'dark-saas' : 'mint';
                     this.applyTheme(newTheme);
                 }
             });
